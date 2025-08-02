@@ -138,6 +138,9 @@ env.__class__.force_optimization_on_debug = methods.force_optimization_on_debug
 env.__class__.module_add_dependencies = methods.module_add_dependencies
 env.__class__.module_check_dependencies = methods.module_check_dependencies
 
+env["version"] = "GelMISH_v1.0"
+env["build_name"] = "Gel-M.I.S.H."
+
 env["x86_libtheora_opt_gcc"] = False
 env["x86_libtheora_opt_vc"] = False
 

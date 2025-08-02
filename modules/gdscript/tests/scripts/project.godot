@@ -1,21 +1,28 @@
-; This is not an actual project.
-; This config only exists to properly set up the test environment.
-; It also helps for opening Godot to edit the scripts, but please don't
-; let the editor changes be saved.
-
+; Engine configuration file.
+; This is the main Gelmish project descriptor.
 config_version=5
 
 [application]
+config/name="GelMISH"
+config/icon="res://icon.png"
 
-config/name="GDScript Integration Test Suite"
+[display]
+window/size/width=1024
+window/size/height=600
+window/stretch/mode="viewport"
+window/stretch/aspect="keep"
+window/vsync/use_vsync=true
 
-[debug]
+[rendering]
+renderer/render_loop="forward_plus"
 
-settings/gdscript/always_track_call_stacks=true
+[mono]
+enabled=true
 
-[input]
+[autoload]
+# Optional: uncomment and point to your plugin loader script
+# PluginLoader=res://scripts/plugin_loader.gd
+# PluginLoader=res://scripts/main.gd
 
-test_input_action={
-"deadzone": 0.2,
-"events": []
-}
+[gui]
+theme/default_font_size=18
